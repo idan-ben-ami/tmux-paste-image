@@ -1,8 +1,10 @@
 # tmux-paste-image
 
-> Paste clipboard images into tmux. Saves to file, sends path to your pane.
+> **DEPRECATED** — Claude Code now supports native image pasting with Ctrl+V / Cmd+V. This plugin is no longer needed.
 
-Perfect for pasting screenshots into Claude Code, vim, or any CLI tool that accepts file paths.
+~~Paste clipboard images into tmux. Saves to file, sends path to your pane.~~
+
+~~Perfect for pasting screenshots into Claude Code, vim, or any CLI tool that accepts file paths.~~
 
 ## How it works
 
